@@ -3,8 +3,10 @@
 
 The purpose of this assignment can be explained in 2 parts
 
-Youtube search page which shows the related videos for the search keyword using the youtube API
 Tic-Tac-Toe game using javascript which is interactive and can be played by two players
+Youtube search page which shows the related videos for the search keyword using the youtube API
+
+### PART-I
 
 This is TIC-TAC-TOE game  developed using AngularJS,html,css.
 Tic-tac-toe (also known as noughts and crosses or Xs and Os) is a paper-and-pencil game for two players, X and O, who take turns marking the spaces in a 3×3 grid. The player who succeeds in placing three of their marks in a horizontal, vertical, or diagonal row wins the game.
@@ -27,7 +29,7 @@ The Java script for Tic-Tac-To with comments explanation is:
 ![](https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/tic%20tac%20JS3.JPG)
 
 
-PART-II
+### PART-II
 
 In this part we use the youtube API to get the search results of the appropriated keyword searched in the search bar.
 
