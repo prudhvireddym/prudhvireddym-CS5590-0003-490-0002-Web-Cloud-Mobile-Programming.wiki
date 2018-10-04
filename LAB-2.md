@@ -1,17 +1,10 @@
-                  #        TIC-TAC-TOE
-                     
-
-
-
 ## TEAM 15
 ## PRAVEEN POLURI,PRUDHVI REDDY.M
-
-
-### This is TIC-TAC-TOE game  developed using AngularJS,html,css.
-### Tic-tac-toe (also known as noughts and crosses or Xs and Os) is a paper-and-pencil game for two players, X and O, who take turns marking the spaces in a 3×3 grid. The player who succeeds in placing three of their marks in a horizontal, vertical, or diagonal row wins the game.
+This is TIC-TAC-TOE game  developed using AngularJS,html,css.
+Tic-tac-toe (also known as noughts and crosses or Xs and Os) is a paper-and-pencil game for two players, X and O, who take turns marking the spaces in a 3×3 grid. The player who succeeds in placing three of their marks in a horizontal, vertical, or diagonal row wins the game.
 ![](https://www.athome.com/dw/image/v2/AAYZ_PRD/on/demandware.static/-/Sites-AtHome/default/dw8ddc6364/images/124217187.jpg?sw=1268&sh=1992&sm=fit)
 
-## html code to declare title,to declare the winner,rest the game and importing the required JavaScript and bootstrap files.
+### html code to declare title,to declare the winner,rest the game and importing the required JavaScript and bootstrap files.
 `<!doctype html>
 <html ng-app="ngOughts">
 <head>
@@ -47,16 +40,13 @@
 </body>
 </html>`
 
-# Javascript file with all comments in the code:
-`var app = angular.module('ngOughts', ['ng']);
+###  Javascript file with all comments in the code:
 
+`var app = angular.module('ngOughts', ['ng']);
 (function() {
     var Board = (function(){
-
         <!--Declaring and initializing various variables used in the game -->
-
         var SIZE, EMPTY, NOUGHT, CROSS, PLAYER_MARKERS, Cell;
-
         SIZE = 3;
         EMPTY = ' ';
         NOUGHT = 'O';
@@ -76,39 +66,30 @@
             }
             return Cell;
         })();
-
         <!--Used to call the reset fuction-->
         function Board() {
             this.reset();
         }
-
         <!--Resetting the board using below algorithm-->
         Board.prototype.reset = function(){
             this.currentPlayer = 0;
             this.grid = [];
             this.won = false;
             this.gameGoingOn = true;
-
             <!--Using 2 loops to push all the boxes to be empty-->
-
             for(var i=0; i < SIZE; i++) {
                 var row = [];
-
                 for(var j=0; j < SIZE; j++) {
                     row.push(new Cell(EMPTY));
                 }
-
                 this.grid.push(row);
             }
-
             return this.grid;
         };
-
         <!--Checking Rows and returning NOUGHTS or CROSS if they equal to 3-->
         Board.prototype._checkRow = function(rowIndex) {
             var numberOfNoughts = 0;
             var numberOfCrosses = 0;
-
             for(var columnIndex = 0; columnIndex < SIZE; columnIndex++) {
                 var cell = this.grid[rowIndex];
                 cell = cell[columnIndex];
@@ -122,19 +103,16 @@
                     numberOfCrosses++;
                 }
             }
-
             if(numberOfNoughts == SIZE) {
                 return NOUGHT;
             } else if(numberOfCrosses == SIZE) {
                 return CROSS;
             }
         };
-
         <!--Checking Colums and returning NOUGHTS or CROSS if they equal to 3-->
         Board.prototype._checkColumn = function(columnIndex) {
             var numberOfNoughts = 0;
             var numberOfCrosses = 0;
-
             for(var rowIndex = 0; rowIndex < SIZE; rowIndex++) {
                 var cell = this.grid[rowIndex][columnIndex];
                 var cellMarker = cell.marker;
@@ -147,19 +125,16 @@
                     numberOfCrosses++;
                 }
             }
-
             if(numberOfNoughts == SIZE) {
                 return NOUGHT;
             } else if(numberOfCrosses == SIZE) {
                 return CROSS;
             }
         }
-
         <!--Checking Diagonals and returning NOUGHTS or CROSS if they equal to 3-->
         Board.prototype._checkDiagonal1 = function() {
             var numberOfNoughts = 0;
             var numberOfCrosses = 0;
-
             for(var i = 0; i<SIZE; i++) {
                 var cellMarker = this.grid[i][i].marker;
                 if(cellMarker == EMPTY) {
@@ -171,7 +146,6 @@
                     numberOfCrosses++;
                 }
             }
-
             if(numberOfNoughts == SIZE) {
                 return NOUGHT;
             } else if(numberOfCrosses == SIZE) {
@@ -310,25 +284,23 @@ app.controller('BoardCtrl', function($scope, Board){
     $scope.board = new Board;
 });
 `
-# Output of TIC-TAC-TOE:
+###Output of TIC-TAC-TOE:
  ![](https://drive.google.com/open?id=1O05HAGCqO9AICidaa9RmEZP28eehQ2NB)
 
-# Here’s the winning screen of TIC-TAC-TOE:
+### Here’s the winning screen of TIC-TAC-TOE:
  ![](https://drive.google.com/open?id=1CkWAK-w4h4pz6lkJI8phOiMDleIGMGCu)
 
 
 # VIDEO SEARCH (USING YOUTUBE API)
 
-## Here is the output search for the keyword search of "Hello"
+### Here is the output search for the keyword search of "Hello"
 ![](https://drive.google.com/open?id=17L5cg2IgS-lq2RKC8F9Ao0KdLRGKSHrw)
 
-Here is the HTML code for Youtube API with comments in the code:
+### Here is the HTML code for Youtube API with comments in the code:
 `<!DOCTYPE html>
 <html lang="en">
     <head>
-
         <title>YouTube Video Search</title>
-
         <!-- Importing Required Scripts,Stylesheets etc..-->
         <script src="https://code.jquery.com/jquery-2.1.3.min.js"></script>
         <script src="js/app.js"></script>
@@ -337,15 +309,12 @@ Here is the HTML code for Youtube API with comments in the code:
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.2/css/bootstrap.min.css">
         <link rel="stylesheet" href="css/style.css">
-
     </head>
     <body>
-
         <!--Declaring youtube header which redirects to the homepage on clicking-->
         <header>
             <h1 class="text-center"><a href="index.html"><b>YouTube</b> Video Search</a></h1>
         </header>
-
         <!--Declaring a row class and using bootstrap to auto adjust on different screens-->
         <div class="row">
             <div class="col-md-8 col-md-offset-2">
@@ -362,7 +331,7 @@ Here is the HTML code for Youtube API with comments in the code:
 </html>` 
 
 
-Here is the javascript file with comments in the code for each block:
+### Here is the javascript file with comments in the code for each block:
  `function tplawesome(e, t) {
     res = e;
     for (var n = 0; n < t.length; n++) {
@@ -372,7 +341,6 @@ Here is the javascript file with comments in the code for each block:
     }
     return res
 }
-
 $(function () {
     <!--The below code gets executed once the submit button is pressed-->
     $("form").on("submit", function (e) {
@@ -381,7 +349,6 @@ $(function () {
         var req = gapi.client.youtube.search.list({
             part: "snippet",
             type: "video",
-
             q: $("#search").val(),
             //NO of videos retrieveed
             maxResults: 20,
@@ -402,7 +369,6 @@ $(function () {
             resetVideoHeight();
         });
     });
-
     $(window).on("resize", resetVideoHeight);
 });
 
@@ -416,8 +382,7 @@ function initialize() {
         // youtube api is ready
     });
 }`
-
-Here is the CSS stylesheet:
+### Here is the CSS stylesheet:
 `body { background: whitesmoke; }
 b {font-family: Impact; }
 header a { color: dodgerblue; text-decoration: none; }
@@ -430,7 +395,6 @@ form, #results { padding: 0 20px; }
     margin-right: auto;
     width: 40%;}
 .w100 { width: 100%; }
-
 .btn-primary { background: #FF1E1E; border-color: white; }
 .btn-primary:hover, .btn-primary:active, .btn-primary:focus { background: #ff795c;  border-color: #F0E68C; }`
 
