@@ -42,6 +42,6 @@ The HTML Code with comments for the youtube API:
 
 The Java script code with comments for Youtube API is:
 
-![](https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/ytb%20java%20script.JPG\)
+![](https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/ytb%20java%20script.JPG)
 
 ![](https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/ytbjs2.JPG)
