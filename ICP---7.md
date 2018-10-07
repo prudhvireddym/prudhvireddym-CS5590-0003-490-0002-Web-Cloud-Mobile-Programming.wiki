@@ -12,7 +12,7 @@ The output we get by adding Zoom Function is.
 Now we can drag and add any branch to other using the below code.
 ![](https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/ICP7/drag%20drop.JPG)
 
-https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/ICP7/drag%20listener.JPG
+![](https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/ICP7/drag%20listener.JPG)
 
 The output for the above code is as below.
 ![](https://github.com/prudhvireddym/prudhvireddym-CS5590-0003-490-0002-Web-Cloud-Mobile-Programming/blob/master/Documentation/ScreenShots/ICP7/Ghost%20CIrcle%20output.JPG)
